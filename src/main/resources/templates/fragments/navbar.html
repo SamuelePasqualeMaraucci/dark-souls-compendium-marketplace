@@ -1,0 +1,52 @@
+<nav th:fragment="navbar"
+     class="navbar navbar-expand bg-dark navbar-dark px-4">
+	 
+    <div class="container-fluid">
+
+        <a class="navbar-brand" th:href="@{/}">
+            Dark Souls Compendium
+        </a>
+
+        <div class="navbar-nav">
+
+            <a class="nav-link" th:href="@{/bosses}">Bosses</a>
+            <a class="nav-link" th:href="@{/areas}">Areas</a>
+            <a class="nav-link" th:href="@{/items_page}">Items</a>
+            <a class="nav-link" th:href="@{/rings}">Rings</a>
+            <a class="nav-link" th:href="@{/trades}">Trades</a>
+
+        </div>
+
+        <div class="navbar-nav ms-auto"
+             th:if="${session.loggedUser == null}">
+
+            <a class="nav-link" th:href="@{/login}">Log in</a>
+            <a class="nav-link" th:href="@{/register}">Sign up</a>
+
+        </div>
+
+        <div class="navbar-nav ms-auto"
+             th:if="${session.loggedUser != null}">
+
+            <a class="nav-link" th:href="@{/my-trades}">
+                My trades
+            </a>
+
+            <a class="nav-link" th:href="@{/messages}">
+                Messages
+            </a>
+
+            <span class="navbar-text mx-3">
+                Hi,
+                <span th:text="${session.loggedUser.username}"></span>
+            </span>
+
+            <a class="nav-link" th:href="@{/logout}">
+                Logout
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>

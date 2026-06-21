@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Items</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+<body>
+
+<div th:replace="~{fragments/navbar :: navbar}"></div>
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h1 class="display-5 fw-bold">
+            Dark Souls Items
+        </h1>
+
+        <p class="lead">
+            Select a category to explore the items of Lordran.
+        </p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+
+                    <h3>🧪 Consumables</h3>
+
+                    <p>
+                        Usable items that aid you throughout your journey.
+                    </p>
+
+                    <a class="btn btn-primary"
+                       th:href="@{/items}">
+                        Explore
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+
+                    <h3>💍 Rings</h3>
+
+                    <p>
+                        Equipment that grants unique bonuses and abilities.
+                    </p>
+
+                    <a class="btn btn-primary"
+                       th:href="@{/rings}">
+                        Explore
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+
+                    <h3>🔥 Souls</h3>
+
+                    <p>
+                        Boss souls and other soul-related items.
+                    </p>
+
+                    <a class="btn btn-primary"
+                       th:href="@{/souls}">
+                        Explore
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+
+                    <h3>🗝️ Key Items</h3>
+
+                    <p>
+                        Essential items required to progress through the game.
+                    </p>
+
+                    <a class="btn btn-primary"
+                       th:href="@{/key_items}">
+                        Explore
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+
+                    <h3>⚒️ Upgrade Materials</h3>
+
+                    <p>
+                        Titanite and other materials used to improve equipment.
+                    </p>
+
+                    <a class="btn btn-primary"
+                       th:href="@{/upgrade}">
+                        Explore
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
